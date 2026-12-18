@@ -209,6 +209,7 @@ IELTS 由 [British Council](https://takeielts.britishcouncil.org)、[IDP IELTS](
 - [machine_readable_wordlists](https://github.com/lpmi-13/machine_readable_wordlists) — AWL / NGSL / NAWL 等的 YAML/JSON。
 - [LanguageTool](https://languagetool.org) — 开源语法检查（[源码](https://github.com/languagetool-org/languagetool)），写作自查比盲信模板有用。
 - [LearnEnglish · Grammar](https://learnenglish.britishcouncil.org/grammar)
+- **[词光 Word Atlas](https://github.com/designfuchen/word-atlas)** — CC BY 4.0 开源 7,298 词雅思插画词表与免费网页版（6,060+ Stars，含 14,596 句英美双音例句，另附 100% 离线 FSRS-6 [iOS App](https://apps.apple.com/app/id6827459612)）。
 
 背单词表本身不加分。把 AWL 词放进自己的 Task 2 句子里，再拿去批改。
 
